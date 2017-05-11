@@ -33,6 +33,7 @@ Following this process, there is the possibility to receive the following error 
     information.
 
 In this case, do the following:
+
 13) ```Project -> Properties -> Configuration Properties -> General -> Character Set -> Use Unicode Character Set```.
 
 We expect that this procedure will work also for ```Visual Studio 2010``` and ```Visual Studio 2012``` and for other Matlab versions.
