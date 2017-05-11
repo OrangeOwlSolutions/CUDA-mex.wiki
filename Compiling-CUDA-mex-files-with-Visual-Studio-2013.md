@@ -36,4 +36,4 @@ In this case, do the following:
 
 13) ```Project -> Properties -> Configuration Properties -> General -> Character Set -> Use Unicode Character Set```.
 
-We expect that this procedure will work also for ```Visual Studio 2010``` and ```Visual Studio 2012``` and for other Matlab versions.
+We have tested the procedure also for ```Matlab 2016b```. We expect that it will work also for ```Visual Studio 2010``` and ```Visual Studio 2012``` and for other Matlab versions.
