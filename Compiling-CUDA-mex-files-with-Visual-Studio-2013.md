@@ -2,7 +2,7 @@ Configuration: ```Matlab 2015b```, ```Visual Studio 2013```, ```Intel 64bit``` m
 
 In ```Visual Studio``` do the following:
 
-1) ```File -> New Project```; Select location and name; in the project type, select ```NVIDIA -> CUDA 8.0``` (choose your CUDA version as appropriate);
+1) ```File -> New Project```; Select location and name; in the project type, select ```NVIDIA -> CUDA 8.0``` (choose your ```CUDA``` version as appropriate);
 
 2) ```Project -> Properties -> Configuration Manager -> Active Solution Platform -> choose x64```;
 
