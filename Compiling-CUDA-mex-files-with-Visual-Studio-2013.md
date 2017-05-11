@@ -26,4 +26,13 @@ In ```Visual Studio``` do the following:
 
 12) After the compilation, the mex file ```projectTitle.mexw64``` will be available at ```...\projectRootDirectory\x64\Release```; remember to add this directory in the Matlab script file; after that, you can call the C/C++ mex routine as a function whose name is the project name; remember to terminate the Matlab script with “```clear mex```” so that you can newly compile the project after any modification without having Matlab keeping the ```.mexw64``` file busy.
 
+Following this process, there is the possibility to receive the following error message
+
+    error MSB8031: Building an MFC project for a non-Unicode character set is deprecated. You must change the project 
+    property to Unicode or download an additional library. See http://go.microsoft.com/fwlink/p/?LinkId=286820 for more 
+    information.
+
+In this case, do the following:
+13) ```Project -> Properties -> Configuration Properties -> General -> Character Set -> Use Unicode Character Set```.
+
 We expect that this procedure will work also for ```Visual Studio 2010``` and ```Visual Studio 2012``` and for other Matlab versions.
