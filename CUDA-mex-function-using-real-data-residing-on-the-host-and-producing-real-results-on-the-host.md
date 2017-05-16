@@ -15,3 +15,10 @@ Finally, we have to create the real output Matlab array/matrix
     plhs[0] = mxCreateDoubleMatrix(1, numElements, mxREAL);
 
 recover the pointer to the first element of the real ouput array/matrix and move the results from the GPU to the CPU.
+
+Once compiled, the mex functionl can be used in the following way:
+
+    a = 1 : 10;
+    b = CUDA_mex_host_to_device_real(a);
+
+where ```a``` is an input array residing on the host and, similarly, ```b``` is a result array residing on the host.
