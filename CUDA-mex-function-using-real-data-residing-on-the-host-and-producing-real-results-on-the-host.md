@@ -8,7 +8,7 @@ We can also recover the number of elements of the input variable (the input vari
 
     int numElements = mxGetN(prhs[0]) * mxGetM(prhs[0]);
 
-After that, we have to move the host data to the device and perform the computations on the device-
+After that, we have to move the host data to the device and perform the computations on the device.
 
 Finally, we have to create the real output Matlab array/matrix
 
